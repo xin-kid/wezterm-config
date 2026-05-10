@@ -1,0 +1,17 @@
+Windows Registry Editor Version 5.00
+
+; ── 在文件夹空白处右键（当前目录）────────────────────────────────
+[HKEY_CLASSES_ROOT\Directory\Background\shell\wezterm]
+@="Open WezTerm Here"
+"Icon"="D:\\Application\\WezTerm\\wezterm-gui.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\wezterm\command]
+@="\"D:\\Application\\WezTerm\\wezterm-gui.exe\" start --no-auto-connect -- wsl.exe -d Ubuntu --cd \"%V\""
+
+; ── 在文件夹图标上右键（选中目录）───────────────────────────────
+[HKEY_CLASSES_ROOT\Directory\shell\wezterm]
+@="Open WezTerm Here"
+"Icon"="D:\\Application\\WezTerm\\wezterm-gui.exe,0"
+
+[HKEY_CLASSES_ROOT\Directory\shell\wezterm\command]
+@="\"D:\\Application\\WezTerm\\wezterm-gui.exe\" start --no-auto-connect -- wsl.exe -d Ubuntu --cd \"%V\""

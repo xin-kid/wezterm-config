@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; 移除文件夹空白处右键菜单
+[-HKEY_CLASSES_ROOT\Directory\Background\shell\WezTerm]
+
+; 移除文件夹图标右键菜单
+[-HKEY_CLASSES_ROOT\Directory\shell\WezTerm]
