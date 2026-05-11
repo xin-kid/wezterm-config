@@ -214,9 +214,6 @@ config.mouse_bindings = {
   },
 }
 
--- ══════════════════════════════════════════════════════════════════
---  Tab 标题：完全参照 wezterm-config/events/tab-title.lua
--- ══════════════════════════════════════════════════════════════════
 local SEMI_LEFT    = ""
 local SEMI_RIGHT   = ""
 local GLYPH_CIRCLE = "󰇷 "

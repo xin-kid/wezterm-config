@@ -53,30 +53,7 @@ wsl --install -d Ubuntu
 config.default_prog = { "wsl.exe", "-d", "你的发行版名称", "--cd", "~" }
 ```
 
-### 5. 配置 Tab 动态标题（可选）
-
-在 WSL 内的 `~/.zshrc` 末尾添加以下内容，让 Tab 实时显示当前运行的命令：
-
-```zsh
-# 执行命令前显示命令名
-function preexec() {
-  echo -ne "\033]0;$(echo "$1" | cut -d' ' -f1 | xargs basename)\007"
-}
-# 命令结束后显示当前目录
-function precmd() {
-  echo -ne "\033]0;zsh: ${PWD/#$HOME/~}\007"
-}
-```
-
-然后执行：
-
-```zsh
-source ~/.zshrc
-```
-
-> 使用 Oh My Zsh 时，将以上代码放在 `source $ZSH/oh-my-zsh.sh` **之后**。
-
-### 6. 添加右键菜单（可选）
+### 5. 添加右键菜单（可选）
 
 双击配置目录下的 `add-context-menu.reg` 导入注册表，即可在文件夹右键菜单中出现「Open WezTerm Here」。
 
@@ -84,7 +61,7 @@ source ~/.zshrc
 
 移除右键菜单：双击 `remove-context-menu.reg`。
 
-### 7. 启动 WezTerm
+### 6. 启动 WezTerm
 
 启动后将自动进入 WSL Ubuntu 的 Home 目录，配置即刻生效。
 
